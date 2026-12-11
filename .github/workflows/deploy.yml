@@ -1,6 +1,9 @@
 name: deploy
 
 on:
+  push:
+    branches:
+      - master
   workflow_dispatch:
 
 jobs:
@@ -25,4 +28,7 @@ jobs:
         echo "::set-output name=SRC_BRANCH::master"
         echo "::set-output name=DEPLOY_BRANCH::gh-pages"
     - name: Deploy website
-      run: yes | bash bin/deploy --verbose                     --src ${{ steps.setup.outputs.SRC_BRANCH }}                     --deploy ${{ steps.setup.outputs.DEPLOY_BRANCH }}
+      run: |
+        yes | bash bin/deploy --verbose \
+          --src ${{ steps.setup.outputs.SRC_BRANCH }} \
+          --deploy ${{ steps.setup.outputs.DEPLOY_BRANCH }}

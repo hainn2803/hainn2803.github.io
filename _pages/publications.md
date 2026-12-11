@@ -1,8 +1,3 @@
 ---
-layout: page
-permalink: /publications/
-title: Publications
-nav: false
+published: false
 ---
-
-Publications will be added here.

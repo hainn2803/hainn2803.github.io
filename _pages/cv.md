@@ -1,8 +1,3 @@
 ---
-layout: page
-permalink: /cv/
-title: CV
-nav: false
+published: false
 ---
-
-CV will be added here.
