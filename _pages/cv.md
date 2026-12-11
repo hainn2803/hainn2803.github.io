@@ -1,8 +1,8 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
-nav: true
-nav_order: 4
-cv_pdf: CV.pdf
+nav: false
 ---
+
+This page is being updated.
