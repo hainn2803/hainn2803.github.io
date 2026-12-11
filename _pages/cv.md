@@ -5,4 +5,4 @@ title: CV
 nav: false
 ---
 
-This page is being updated.
+CV will be added here.
